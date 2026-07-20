@@ -1,0 +1,116 @@
+/* Estilos generales */
+body{
+    font-family: system-ui, Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header{
+    background-color: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+
+nav li{
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Contenido */
+main{
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section,
+aside{
+    background-color: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Títulos */
+h1{
+    color: #ff3b30;
+    font-size: 42px;
+    text-align: center;
+}
+
+h2{
+    color: #111;
+}
+
+/* Párrafos */
+p{
+    font-size: 18px;
+    color: #555;
+}
+
+/* Imágenes */
+img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Precio */
+.precio{
+    color: #ff3b30;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.precio-viejo{
+    color: gray;
+    text-decoration: line-through;
+}
+
+.descuento{
+    color: green;
+    font-weight: bold;
+}
+
+/* Botón */
+.boton{
+    display: inline-block;
+    background-color: #111;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+
+.boton:hover{
+    background-color: #ff3b30;
+}
+
+/* Opiniones */
+article{
+    margin-top: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Footer */
+footer{
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
